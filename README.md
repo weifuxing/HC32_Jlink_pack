@@ -15,3 +15,4 @@ HC32单片机Jlink烧录插件
 ## 注意事项
 - 请确保您的Jlink烧录工具版本与插件兼容。
 - 在烧录过程中，请遵循HC32单片机的相关烧录指南和Jlink的使用说明。
+![项目截图](https://github.com/weifuxing/HC32_Jlink_pack/blob/main/J-FLASH-%20%20%E5%8D%8E%E5%A4%A7-HC32xxx_J-Flash_V2.0/ReadMe.jpg)
